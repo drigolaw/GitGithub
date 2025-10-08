@@ -1,0 +1,1 @@
+Olá, esse prohjeto ensina a usar o Git
